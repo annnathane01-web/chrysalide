@@ -1,0 +1,20 @@
+{
+  "name": "Chrysalide — mon bilan et ma vision",
+  "short_name": "Chrysalide",
+  "description": "Le temps où la chenille devient papillon. Faire le bilan de son année, donner un sens à la suivante, puis la suivre semaine après semaine.",
+  "lang": "fr",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#3E1F47",
+  "background_color": "#3E1F47",
+  "categories": ["lifestyle", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
